@@ -1,0 +1,53 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/macbookair/mvp-project/backend/GovernmentAdvisor/wwwroot/images/Screenshot 1447-06-19 at 7.31.22\u202Fpm.png",
+      "PackagePath": "staticwebassets/images/Screenshot 1447-06-19 at 7.31.22\u202Fpm.png"
+    },
+    {
+      "Id": "/Users/macbookair/mvp-project/backend/GovernmentAdvisor/wwwroot/images/driving_license_step1.png",
+      "PackagePath": "staticwebassets/images/driving_license_step1.png"
+    },
+    {
+      "Id": "/Users/macbookair/mvp-project/backend/GovernmentAdvisor/wwwroot/images/id_step2.png",
+      "PackagePath": "staticwebassets/images/id_step2.png"
+    },
+    {
+      "Id": "/Users/macbookair/mvp-project/backend/GovernmentAdvisor/wwwroot/images/license_step1.png",
+      "PackagePath": "staticwebassets/images/license_step1.png"
+    },
+    {
+      "Id": "/Users/macbookair/mvp-project/backend/GovernmentAdvisor/wwwroot/images/passport_step1.png",
+      "PackagePath": "staticwebassets/images/passport_step1.png"
+    },
+    {
+      "Id": "/Users/macbookair/mvp-project/backend/GovernmentAdvisor/wwwroot/images/passport_step2.png",
+      "PackagePath": "staticwebassets/images/passport_step2.png"
+    },
+    {
+      "Id": "/Users/macbookair/mvp-project/backend/GovernmentAdvisor/wwwroot/images/transfer_1.png",
+      "PackagePath": "staticwebassets/images/transfer_1.png"
+    },
+    {
+      "Id": "/Users/macbookair/mvp-project/backend/GovernmentAdvisor/wwwroot/images/visa_step2.png",
+      "PackagePath": "staticwebassets/images/visa_step2.png"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.GovernmentAdvisor.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.GovernmentAdvisor.props",
+      "PackagePath": "build\\GovernmentAdvisor.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.GovernmentAdvisor.props",
+      "PackagePath": "buildMultiTargeting\\GovernmentAdvisor.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.GovernmentAdvisor.props",
+      "PackagePath": "buildTransitive\\GovernmentAdvisor.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

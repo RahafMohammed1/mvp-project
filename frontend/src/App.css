@@ -1,0 +1,61 @@
+* { box-sizing: border-box; font-family: "Tajawal", sans-serif; }
+body { background: #f0f4f2; margin: 0; direction: rtl; }
+
+.chat-container {
+  width: 100%; max-width: 520px; height: 90vh; margin: 28px auto; background: #fff;
+  border-radius: 14px; box-shadow: 0 6px 26px rgba(0,0,0,0.08); display: flex; flex-direction: column; overflow: hidden;
+}
+
+.chat-header { background: #0f6b37; color: #fff; padding: 16px; text-align: center; font-weight: 700; }
+
+.chat-messages { flex: 1; padding: 16px; overflow-y: auto; background: linear-gradient(#eaf3ea, #e7efe7); }
+
+.message.user {
+  align-self: flex-end; background: linear-gradient(180deg,#d9f0d9,#c9ecc9);
+  padding: 10px 14px; border-radius: 14px 14px 4px 14px; max-width: 78%; margin-bottom: 12px; font-size: 15px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+}
+
+.message.bot {
+  align-self: flex-start; max-width: 92%; margin-bottom: 12px;
+}
+
+.message.bot .bot-card {
+  background: #fff; border: 1px solid #e1e7e1; padding: 12px; border-radius: 12px; box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+}
+
+.bot-result {
+  font-weight: 700; color: #0b6fa4; margin-bottom: 8px; font-size: 16px;
+}
+
+.bot-reason {
+  font-size: 14px; color: #555; font-style: italic; margin-bottom: 6px;
+}
+
+.bot-steps { margin: 8px 0 6px 0; padding-left: 18px; color: #1f2937; }
+.bot-steps li { margin-bottom: 6px; line-height: 1.45; }
+
+.bot-links a { color: #0f6b37; text-decoration: none; font-size: 14px; display: inline-block; margin-bottom: 6px; }
+.bot-links a:hover { text-decoration: underline; }
+
+.bot-images { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+.bot-images img {
+  width: 120px; height: 80px;object-fit: contain;border-radius: 8px; border: 1px solid #ddd;background-color: #fff; padding: 4px;          }
+
+
+.message.bot.typing { background: #fff; padding: 8px 12px; border-radius: 12px; }
+.dot { display: inline-block; width: 8px; height: 8px; background: #0f6b37; border-radius: 50%; margin: 0 4px; animation: blink 1s infinite; }
+.dot:nth-child(2){ animation-delay: .15s } .dot:nth-child(3){ animation-delay: .3s }
+@keyframes blink { 0% { opacity: .2 } 50% { opacity: 1 } 100% { opacity: .2 } }
+
+.chat-input-container { display:flex; padding:12px; gap:8px; border-top:1px solid #e6efe6; background:#fff; }
+.chat-input { flex:1; padding:12px; border-radius:10px; border:1px solid #cfd8cf; font-size:15px; }
+.chat-send-btn { background:#0f6b37; color:#fff; border:none; padding:10px 16px; border-radius:10px; cursor:pointer; }
+.chat-send-btn:disabled { background:#9fccb0; cursor:not-allowed; }
+
+.bot-reason {
+  font-size: 14px;
+  color: #b45309; 
+  margin-bottom: 8px;
+}
+
